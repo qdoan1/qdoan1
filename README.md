@@ -1,10 +1,10 @@
 # Quang Doan
 
-**Statistics & Data Science + Math @ UMass Amherst · ML, computer vision & statistical modeling**
+**Statistics & Data Science + CS @ UMass Amherst · ML, computer vision & statistical modeling**
 
 ## About me
 
-- B.S. Statistics & Data Science and B.S. Mathematics (Computing) at UMass Amherst, expected May 2028 · GPA 4.00/4.00, Dean's List
+- B.S. Statistics & Data Science and B.S. Computer Science at UMass Amherst, expected May 2028 · GPA 4.00/4.00, Dean's List
 - Google Data Analytics Professional Certificate
 - Undergraduate researcher in two groups: Gaussian process modeling with Prof. Lulu Kang, and legal-text NLP data with the Reimagining Justice Lab
 - HackUMass XIII winner: Most Novel Use of AI
