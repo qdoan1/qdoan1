@@ -1,6 +1,6 @@
 # Quang Doan
 
-** ML, computer vision & statistical modeling**
+**ML, computer vision & statistical modeling**
 
 ## About me
 
